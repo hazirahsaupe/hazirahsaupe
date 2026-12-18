@@ -2,7 +2,7 @@
 
 🎓 Statistics Undergraduate at Universiti Teknologi MARA (UiTM) Kelantan Kampus Kota Bharu
 
-I'm passionate about using data to solve real-world problems through statistics, data analytics, machine learning, and big data technologies. I'm currently seeking internship opportunities where I can apply my analytical skills and continue learning from industry professionals.
+I'm passionate about using data to solve real-world problems through statistics, data analytics, machine learning, and big data technologies. I'm currently seeking job opportunities where I can apply my analytical skills and continue learning from industry professionals.
 
 ## 🌱 Currently Learning (Basic)
 - Python for Data Analytics
